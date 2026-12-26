@@ -1,7 +1,8 @@
 // Dados reais conferidos em 26/12/2026 (Instagram oficial @sumauma_turismo + cadastro no Maps).
+// Marca atual: MAUMA Turismo (logo laranja vista por Ítalo no Instagram em 26/12/2026); o @ continua @sumauma_turismo.
 // Sem preços, durações ou roteiros fechados: nada disso foi confirmado pela empresa.
 export const empresa = {
-  nome: 'Sumaúma EcoTour',
+  nome: 'MAUMA Turismo',
   slogan: 'Turismo de experiência e contemplação',
   cidade: 'Barreirinhas/MA',
   endereco: 'Av. Amapá, s/n — Barreirinhas/MA',
@@ -37,7 +38,7 @@ export const experiencias = [
     numero: '03',
     titulo: 'Expedições sob medida',
     texto:
-      'Viagens, expedições e experiências únicas pelo Maranhão, desenhadas a partir do que você quer viver — de Atins aos encantos maranhenses fora do roteiro comum. Conta a ideia que a Sumaúma monta o caminho.',
+      'Viagens, expedições e experiências únicas pelo Maranhão, desenhadas a partir do que você quer viver — de Atins aos encantos maranhenses fora do roteiro comum. Conta a ideia que a MAUMA monta o caminho.',
     imagem: '/images/atins-aereo.webp',
     alt: 'Vista aérea da vila de Atins entre o rio, o mar e as dunas',
     tags: ['Atins', 'Roteiro personalizado', 'Grupos e famílias'],

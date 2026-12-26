@@ -1,6 +1,6 @@
-# Sumaúma EcoTour
+# MAUMA Turismo
 
-Site institucional da **Sumaúma EcoTour** — turismo de experiência e contemplação
+Site institucional da **MAUMA Turismo** (marca atual vista no Instagram em 26/12/2026; perfil @sumauma_turismo) — turismo de experiência e contemplação
 nos Lençóis Maranhenses, a partir de Barreirinhas/MA.
 
 - Experiências: lagoas dos Lençóis, Rio Preguiças (Vassouras, Mandacaru, Caburé)
