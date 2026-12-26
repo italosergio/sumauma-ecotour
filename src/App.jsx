@@ -32,7 +32,7 @@ export default function App() {
   const enviar = (e) => {
     e.preventDefault()
     const linhas = [
-      `Olá, Sumaúma EcoTour! Sou ${form.nome || '...'}.`,
+      `Olá, MAUMA Turismo! Sou ${form.nome || '...'}.`,
       `Quero saber mais sobre: ${form.experiencia}.`,
       form.data ? `Data pretendida: ${form.data.split('-').reverse().join('/')}.` : '',
       `Pessoas: ${form.pessoas}.`,
@@ -44,9 +44,9 @@ export default function App() {
   return (
     <>
       <header className={`topo ${scrolled ? 'topo--solido' : ''}`}>
-        <a className="marca" href="#inicio" aria-label="Sumaúma EcoTour — início">
-          <img src="/images/logo-sumauma.webp" alt="" />
-          <span><strong>SUMAÚMA</strong><small>ECOTOUR · BARREIRINHAS</small></span>
+        <a className="marca" href="#inicio" aria-label="MAUMA Turismo — início">
+          <img src="/images/simbolo-mauma.webp" alt="" />
+          <span><strong>MAUMA</strong><small>TURISMO · BARREIRINHAS</small></span>
         </a>
         <button className="menu-botao" onClick={() => setMenu(!menu)} aria-expanded={menu} aria-label="Abrir menu">☰</button>
         <nav className={menu ? 'aberto' : ''} onClick={() => setMenu(false)}>
@@ -68,7 +68,7 @@ export default function App() {
             <h1>Aventure-se<br /><em>devagar.</em></h1>
             <p className="hero-texto">
               Lagoas, rio e dunas a partir de Barreirinhas, com quem conhece os encantos
-              maranhenses de perto. Você conta o que quer viver; a Sumaúma desenha o caminho.
+              maranhenses de perto. Você conta o que quer viver; a MAUMA desenha o caminho.
             </p>
             <div className="hero-acoes">
               <a className="botao botao--sol" href={empresa.whatsappBio} target="_blank" rel="noreferrer">Falar no WhatsApp</a>
@@ -83,10 +83,10 @@ export default function App() {
         </section>
 
         <section className="manifesto">
-          <p className="kicker kicker--escuro">Por que Sumaúma</p>
-          <h2>Como a árvore que dá nome à casa: <em>raiz no território, copa aberta pro horizonte.</em></h2>
+          <p className="kicker kicker--escuro">Por que MAUMA</p>
+          <h2>Experiência e contemplação: <em>raiz no território, olhar aberto pro horizonte.</em></h2>
           <div className="manifesto-grade">
-            <p>Especialista em turismo de experiência e contemplação, a Sumaúma EcoTour recebe você em Barreirinhas, a porta dos Lençóis Maranhenses, e monta viagens e expedições sob medida pelo Maranhão.</p>
+            <p>Especialista em turismo de experiência e contemplação, a MAUMA Turismo recebe você em Barreirinhas, a porta dos Lençóis Maranhenses, e monta viagens e expedições sob medida pelo Maranhão.</p>
             <p>Sem roteiro engessado e sem pressa: cada saída é combinada com você — época das lagoas, ritmo do grupo, o que você quer fotografar, onde quer parar pra simplesmente olhar.</p>
           </div>
         </section>
@@ -104,7 +104,7 @@ export default function App() {
                 <h3>{exp.titulo}</h3>
                 <p>{exp.texto}</p>
                 <ul className="tags">{exp.tags.map((t) => <li key={t}>{t}</li>)}</ul>
-                <a className="botao" href={waTexto(`Olá, Sumaúma EcoTour! Quero saber mais sobre: ${exp.titulo}.`)} target="_blank" rel="noreferrer">Quero essa experiência</a>
+                <a className="botao" href={waTexto(`Olá, MAUMA Turismo! Quero saber mais sobre: ${exp.titulo}.`)} target="_blank" rel="noreferrer">Quero essa experiência</a>
               </div>
             </article>
           ))}
@@ -160,18 +160,18 @@ export default function App() {
             </div>
             <label>Mensagem<textarea rows="3" value={form.mensagem} onChange={(e) => setForm({ ...form, mensagem: e.target.value })} placeholder="Conta um pouco do que você quer viver…" /></label>
             <button className="botao botao--sol" type="submit">Enviar pelo WhatsApp</button>
-            <small>Abre o WhatsApp da Sumaúma com a mensagem pronta. Sem compromisso.</small>
+            <small>Abre o WhatsApp da MAUMA com a mensagem pronta. Sem compromisso.</small>
           </form>
         </section>
       </main>
 
       <footer className="rodape">
-        <img src="/images/logo-sumauma.webp" alt="" />
-        <p><strong>SUMAÚMA ECOTOUR</strong> — turismo de experiência e contemplação</p>
+        <img src="/images/logo-mauma.webp" alt="MAUMA Turismo" />
+        <p><strong>MAUMA TURISMO</strong> — turismo de experiência e contemplação</p>
         <p>{empresa.endereco} · {empresa.instagram}</p>
       </footer>
 
-      <a className="whats-flutuante" href={empresa.whatsappBio} target="_blank" rel="noreferrer" aria-label="Falar com a Sumaúma EcoTour no WhatsApp"><WhatsIcon /></a>
+      <a className="whats-flutuante" href={empresa.whatsappBio} target="_blank" rel="noreferrer" aria-label="Falar com a MAUMA Turismo no WhatsApp"><WhatsIcon /></a>
 
       {lightbox !== null && (
         <div className="lightbox" role="dialog" aria-label="Foto ampliada" onClick={() => setLightbox(null)}>
